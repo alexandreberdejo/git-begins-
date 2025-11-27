@@ -8,3 +8,7 @@ commande push
 
 commande git pull
 -git pull
+
+commande branche
+-git branche = création de branche 
+-git switch = basculer sur la branche 
