@@ -1,6 +1,10 @@
-git clone URL
+cloner
+-git clone URL
 
-git add
-git commit
-git push
+commande push
+-git add
+-git commit
+-git push
 
+commande git pull
+-git pull
